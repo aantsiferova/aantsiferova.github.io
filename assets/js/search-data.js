@@ -68,7 +68,13 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-09-22-smbu_summer_school/";
-            },},{id: "projects-adversarial-attacks-on-image-video-quality-metrics",
+            },},{id: "news-presented-our-work-at-acm-international-conference-on-multimedia-acm-mm-2026-in-rio-de-janeiro-brazil-and-our-papers-received-two-awards-tiqa-human-aligned-perceptual-text-quality-assessment-in-generated-images-won-the-best-paper-award-and-vcr-bench-a-modular-open-source-benchmark-for-video-classification-robustness-won-the-best-open-source-software-award-see-the-full-list-of-awards",
+          title: 'Presented our work at ACM International Conference on Multimedia (ACM MM 2026) in...',
+          description: "",
+          section: "News",},{id: "news-my-phd-student-ekaterina-shumitskaya-and-i-presented-our-paper-robust-image-quality-assessment-via-feature-space-smoothing-at-the-british-machine-vision-conference-bmvc-2026-in-lancaster-uk",
+          title: 'My PhD student Ekaterina Shumitskaya and I presented our paper “Robust Image Quality...',
+          description: "",
+          section: "News",},{id: "projects-adversarial-attacks-on-image-video-quality-metrics",
           title: 'Adversarial Attacks on Image/Video Quality Metrics',
           description: "New attacks and a large-scale benchmark revealing vulnerabilities of learning-based image and video quality metrics.",
           section: "Projects",handler: () => {
